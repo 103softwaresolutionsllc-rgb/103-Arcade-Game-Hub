@@ -2568,3 +2568,73 @@ body.landing-page .hub-footer {
     font-size: 0.78rem;
   }
 }
+
+/* Landing page gets its own backdrop — a deep-space arcade sky, not the hub's castle scene */
+body.landing-page .hub-atmosphere {
+  background-color: #04060f;
+  background-image:
+    radial-gradient(ellipse 55% 34% at 50% -4%, rgba(80,180,255,.20), transparent 62%),
+    radial-gradient(ellipse 42% 26% at 86% 64%, rgba(160,90,255,.13), transparent 58%),
+    radial-gradient(ellipse 46% 28% at 10% 82%, rgba(255,140,0,.10), transparent 55%),
+    radial-gradient(circle, rgba(255,255,255,.85) 1px, transparent 1.6px),
+    radial-gradient(circle, rgba(160,220,255,.6) 1px, transparent 1.6px),
+    linear-gradient(180deg, #060b1d 0%, #04060f 100%);
+  background-size: auto, auto, auto, 130px 130px, 210px 210px, auto;
+  background-position: center top, center, center, 0 0, 60px 90px, center top;
+}
+
+body.landing-page .hub-atmosphere::before {
+  background:
+    radial-gradient(ellipse 50% 30% at 50% 0%, rgba(80,180,255,.10), transparent 60%),
+    radial-gradient(ellipse 40% 24% at 80% 70%, rgba(160,90,255,.08), transparent 55%);
+}
+
+/* About the division */
+body.landing-page .landing-about {
+  padding: 1.2rem 1.1rem 1.3rem;
+  border-radius: 22px;
+  border: 1px solid rgba(255,255,255,.16);
+  background: rgba(8,14,24,.72);
+  box-shadow: 0 14px 36px rgba(0,0,0,.4);
+}
+
+body.landing-page .landing-about-lede {
+  margin: 0 0 0.7rem;
+  font-size: 1.02rem;
+  line-height: 1.55;
+  color: #e8ecf6;
+}
+
+body.landing-page .landing-about-copy {
+  margin: 0 0 0.7rem;
+  color: var(--muted);
+  font-size: 0.94rem;
+  line-height: 1.6;
+}
+
+body.landing-page .landing-about-points {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.6rem;
+  margin-top: 1rem;
+}
+
+body.landing-page .landing-about-point {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding: 0.8rem 0.9rem;
+  border-radius: 12px;
+  border: 1px solid rgba(0,255,255,.25);
+  background: rgba(8,16,28,.6);
+}
+
+body.landing-page .landing-about-point span { font-size: 1.3rem; }
+body.landing-page .landing-about-point strong { color: #fff; font-size: 0.92rem; }
+body.landing-page .landing-about-point small { color: var(--muted); font-size: 0.8rem; line-height: 1.4; }
+
+@media (min-width: 720px) {
+  body.landing-page .landing-about-points {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
