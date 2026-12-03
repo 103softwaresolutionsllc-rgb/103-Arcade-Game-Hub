@@ -2638,3 +2638,30 @@ body.landing-page .landing-about-point small { color: var(--muted); font-size: 0
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
+
+body.landing-page .landing-portfolio-note {
+  margin: -0.3rem 0 0.9rem;
+  color: var(--muted);
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+
+body.landing-page .landing-next {
+  padding: 1.2rem 1.1rem 1.3rem;
+  border-radius: 22px;
+  border: 1px solid rgba(255,255,255,.16);
+  background: rgba(8,14,24,.72);
+  box-shadow: 0 14px 36px rgba(0,0,0,.4);
+}
+
+@media (min-width: 720px) {
+  body.landing-page .landing-next .landing-about-points {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1080px) {
+  body.landing-page .landing-next .landing-about-points {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
