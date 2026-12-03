@@ -1680,6 +1680,122 @@ body.hub-page .arcade-mini small {
   line-height: 1.3;
 }
 
+body.hub-page .hub-platforms {
+  margin-top: 1.6rem;
+}
+
+body.hub-page .platform-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+body.hub-page .platform-card {
+  display: flex;
+  flex-direction: column;
+  padding: 1rem 0.9rem;
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,.16);
+  background: rgba(8,16,28,.72);
+  box-shadow: 0 10px 26px rgba(0,0,0,.35);
+}
+
+body.hub-page .platform-card-ico {
+  margin: 0 0 0.35rem;
+  font-size: 1.7rem;
+  line-height: 1;
+}
+
+body.hub-page .platform-card h3 {
+  font-size: 1rem;
+  font-weight: 800;
+  color: #fff;
+  margin: 0;
+}
+
+body.hub-page .platform-card-blurb {
+  margin: 0.35rem 0 0;
+  color: var(--muted);
+  font-size: 0.82rem;
+  line-height: 1.4;
+  flex: 1 1 auto;
+}
+
+body.hub-page .platform-card-tags {
+  margin: 0.55rem 0 0.7rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--yellow);
+}
+
+body.hub-page .platform-card-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+body.hub-page .platform-card-links a {
+  display: inline-block;
+  padding: 0.5rem 0.75rem;
+  border-radius: 10px;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  text-decoration: none;
+  color: #061018;
+  background: var(--cyan);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+body.hub-page .platform-card-links a:hover,
+body.hub-page .platform-card-links a:focus-visible {
+  transform: translateY(-2px);
+  box-shadow: 0 0 18px rgba(0,255,255,.35);
+  outline: none;
+}
+
+body.hub-page .hub-divisions {
+  margin-top: 1.6rem;
+  padding: 1.1rem 1rem;
+  border-radius: 14px;
+  border: 1px solid rgba(255,180,40,.45);
+  background: rgba(8,16,28,.72);
+  box-shadow: 0 10px 26px rgba(0,0,0,.35);
+}
+
+body.hub-page .hub-divisions-copy {
+  margin: 0 0 0.85rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+body.hub-page .hub-divisions-copy strong {
+  color: #fff;
+}
+
+body.hub-page .hub-divisions-cta {
+  display: inline-block;
+  padding: 0.6rem 0.9rem;
+  border-radius: 10px;
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  text-decoration: none;
+  color: #061018;
+  background: #ff9a2e;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+body.hub-page .hub-divisions-cta:hover,
+body.hub-page .hub-divisions-cta:focus-visible {
+  transform: translateY(-2px);
+  box-shadow: 0 0 18px rgba(255,154,46,.4);
+  outline: none;
+}
+
 body.hub-page .hub-adventure-world {
   font-size: 0.75rem;
   font-weight: 800;
@@ -1802,6 +1918,9 @@ body.hub-page .hub-footer p {
   }
   body.hub-page .world-card { height: 100%; }
   body.hub-page .arcade-card-row {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  body.hub-page .platform-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
