@@ -2765,3 +2765,27 @@ body.landing-page .hub-atmosphere {
   body.landing-page .hub-atmosphere { animation: none; }
   body.landing-page .platform-card { transition: none; }
 }
+
+body.landing-page .landing-feature-art { padding: 0; overflow: hidden; }
+body.landing-page .landing-feature-art img {
+  width: 100%;
+  height: 100%;
+  max-height: 320px;
+  object-fit: cover;
+  object-position: center 18%;
+  display: block;
+}
+
+@media (min-width: 720px) {
+  body.landing-page .landing-feature-art img { max-height: none; min-height: 340px; }
+}
+
+.platform-card-img {
+  width: 64px;
+  height: 64px;
+  border-radius: 16px;
+  object-fit: cover;
+  display: block;
+  margin-bottom: 0.5rem;
+  box-shadow: 0 6px 16px rgba(0,0,0,.35);
+}
