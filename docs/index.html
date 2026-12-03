@@ -4,233 +4,177 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#000000">
-  <title>103 Arcade Hub — 103 Software Solutions LLC</title>
+  <meta name="description" content="103 Arcade Studios — fun, safe learning games for kids. Explore Reading, Spelling, and Math Worlds in your browser, and find our games on mobile, itch.io, and Google Playground.">
+  <title>103 Arcade Studios — Learning Games for Kids | 103 Software Solutions LLC</title>
   <link rel="icon" href="arcade-logo.png" type="image/png">
   <link rel="stylesheet" href="theme.css">
 </head>
-<body class="hub-page">
+<body class="hub-page landing-page">
   <div class="hub-atmosphere" aria-hidden="true"></div>
-  <div class="app hub">
-    <header class="hub-topbar">
+  <div class="app landing">
+    <header class="hub-topbar landing-topbar">
       <a class="hub-brand" href="index.html" aria-label="103 Arcade Studios home">
         <img class="hub-brand-logo" src="arcade-logo.png" alt="" width="72" height="72" onerror="this.onerror=null;this.src='arcade-logo.svg'">
         <span class="hub-brand-name">103 Arcade Studios</span>
       </a>
-      <nav class="hub-nav" aria-label="Hub">
-        <a class="hub-nav-link is-active" href="index.html">
-          <span class="hub-nav-ico" aria-hidden="true">⌂</span>
-          Home
+      <nav class="hub-nav" aria-label="Landing">
+        <a class="hub-nav-link" href="#worlds">
+          <span class="hub-nav-ico" aria-hidden="true">🌍</span>
+          Worlds
         </a>
         <a class="hub-nav-link" href="#games">
           <span class="hub-nav-ico" aria-hidden="true">▶</span>
           Games
         </a>
-        <button class="hub-nav-link" type="button" id="hub-nav-profile">
-          <span class="hub-nav-ico" aria-hidden="true">☺</span>
-          Profile
-        </button>
-        <button class="hub-nav-link" type="button" id="hub-nav-settings">
-          <span class="hub-nav-ico" aria-hidden="true">⚙</span>
-          Settings
-        </button>
+        <a class="hub-nav-link" href="#divisions">
+          <span class="hub-nav-ico" aria-hidden="true">★</span>
+          Divisions
+        </a>
       </nav>
       <div class="hub-userchip">
-        <button class="hub-userchip-btn" type="button" id="hub-userchip-btn" aria-haspopup="dialog">
-          <img class="hub-userchip-avatar" src="assets/hub/player-hero.png" alt="" onerror="this.onerror=null;this.src='assets/hub/player-hero.svg'">
-          <span id="hub-userchip-name">Explorer</span>
-          <span aria-hidden="true">▾</span>
-        </button>
-        <button class="icon-btn hub-mute" id="hub-mute" type="button" aria-label="Mute sounds">🔊</button>
+        <a class="landing-enter-btn" href="hub.html">Enter the Arcade</a>
       </div>
     </header>
 
-    <div class="hub-board">
-      <aside class="hub-rail hub-rail--left" aria-label="Your journey">
-        <section class="hub-glass">
-          <h2>Your Journey</h2>
-          <ul class="hub-journey-stats">
-            <li>
-              <span class="hub-stat-ico hub-stat-ico--xp" aria-hidden="true">✦</span>
-              <span>XP</span>
-              <strong id="hub-stat-xp">0</strong>
-            </li>
-            <li>
-              <span class="hub-stat-ico hub-stat-ico--stars" aria-hidden="true">★</span>
-              <span>Stars</span>
-              <strong id="hub-stat-stars">0</strong>
-            </li>
-            <li>
-              <span class="hub-stat-ico hub-stat-ico--companions" aria-hidden="true">🐾</span>
-              <span>Companions</span>
-              <strong id="hub-stat-companions">0</strong>
-            </li>
-          </ul>
-          <p class="hub-journey-foot"><span aria-hidden="true">🌱</span> Keep going!</p>
-        </section>
-      </aside>
-
-      <main class="hub-main">
-        <section class="hub-hero" aria-label="Welcome">
-          <div class="hub-hero-party" aria-hidden="true">
-            <img class="hub-hero-kid" src="assets/hub/player-hero.png" alt="" onerror="this.onerror=null;this.src='assets/hub/player-hero.svg'">
-            <img class="hub-hero-dog" src="assets/hub/companion-hero.png" alt="" onerror="this.onerror=null;this.src='assets/hub/companion-hero.svg'">
+    <main class="landing-main">
+      <section class="landing-hero" aria-label="Welcome to 103 Arcade Studios">
+        <div class="landing-hero-copy">
+          <h1 class="landing-hero-title">Big dreams. Better skills. Brighter future.</h1>
+          <p class="landing-hero-sub">Fun, safe learning games from <strong>103 Arcade Studios</strong> — explore three learning worlds right in your browser, and find our games on mobile, itch.io, and Google Playground.</p>
+          <div class="landing-hero-ctas">
+            <a class="landing-cta-primary" href="hub.html">🎮 Enter the Arcade</a>
+            <a class="landing-cta-secondary" href="#games">See the games</a>
           </div>
-          <div class="hub-welcome">
-            <h1 class="hub-welcome-title">Welcome back<span id="hub-player-greet">, Explorer</span>!</h1>
-            <p class="hub-welcome-sub">Three worlds. Endless adventures. Choose a world and keep exploring!</p>
-            <div class="hub-xp" role="img" id="hub-xp" aria-label="Level progress">
-              <span class="hub-xp-star" aria-hidden="true">★</span>
-              <span class="hub-xp-label" id="hub-xp-label">Level 1 Adventurer</span>
-              <div class="hub-xp-track">
-                <div class="hub-xp-fill" id="hub-xp-fill"></div>
-              </div>
-              <span class="hub-xp-count" id="hub-xp-count">0 / 500 XP</span>
+          <p class="landing-hero-note">Free to play in your browser · No downloads · Made for kids and families</p>
+        </div>
+        <div class="hub-hero-party landing-hero-party" aria-hidden="true">
+          <img class="hub-hero-kid" src="assets/hub/player-hero.png" alt="" onerror="this.onerror=null;this.src='assets/hub/player-hero.svg'">
+          <img class="hub-hero-dog" src="assets/hub/companion-hero.png" alt="" onerror="this.onerror=null;this.src='assets/hub/companion-hero.svg'">
+        </div>
+      </section>
+
+      <section class="landing-section" id="worlds" aria-label="Explore the Worlds">
+        <h2 class="hub-section-label">Explore the Worlds</h2>
+        <div class="world-card-grid">
+          <a class="world-card world-card--reading" href="wordquest-quest.html">
+            <div class="world-card-art" style="background-image:url('assets/worlds/reading/backgrounds/reading-hub-card.webp')"></div>
+            <div class="world-card-body">
+              <p class="world-card-kicker"><span aria-hidden="true">📖</span></p>
+              <h2>Reading World</h2>
+              <p class="world-card-tags">Stories • Comprehension • Vocabulary</p>
+              <span class="world-card-cta">Enter World →</span>
             </div>
-          </div>
-        </section>
+          </a>
+          <a class="world-card world-card--spelling" href="spellbuzz-quest.html">
+            <div class="world-card-art" style="background-image:url('assets/worlds/spelling/backgrounds/spelling-hub-card.webp')"></div>
+            <div class="world-card-body">
+              <p class="world-card-kicker"><span aria-hidden="true">🔤</span></p>
+              <h2>Spelling World</h2>
+              <p class="world-card-tags">Sounds • Letters • Words</p>
+              <span class="world-card-cta">Enter World →</span>
+            </div>
+          </a>
+          <a class="world-card world-card--math" href="numbuzz-quest.html">
+            <div class="world-card-art" style="background-image:url('assets/worlds/math/backgrounds/math-hub-card.webp')"></div>
+            <div class="world-card-body">
+              <p class="world-card-kicker"><span aria-hidden="true">🧮</span></p>
+              <h2>Math World</h2>
+              <p class="world-card-tags">Counting • Operations • Problem Solving</p>
+              <span class="world-card-cta">Enter World →</span>
+            </div>
+          </a>
+        </div>
+      </section>
 
-        <section class="hub-worlds" aria-label="Enter a Learning World">
-          <div class="world-card-grid">
-            <a class="world-card world-card--reading" href="wordquest-quest.html">
-              <div class="world-card-art" style="background-image:url('assets/worlds/reading/backgrounds/reading-hub-card.webp')"></div>
-              <div class="world-card-body">
-                <p class="world-card-kicker"><span aria-hidden="true">📖</span></p>
-                <h2>Reading World</h2>
-                <p class="world-card-tags">Stories • Comprehension • Vocabulary</p>
-                <span class="world-card-cta">Enter World →</span>
-              </div>
-            </a>
-            <a class="world-card world-card--spelling" href="spellbuzz-quest.html">
-              <div class="world-card-art" style="background-image:url('assets/worlds/spelling/backgrounds/spelling-hub-card.webp')"></div>
-              <div class="world-card-body">
-                <p class="world-card-kicker"><span aria-hidden="true">🔤</span></p>
-                <h2>Spelling World</h2>
-                <p class="world-card-tags">Sounds • Letters • Words</p>
-                <span class="world-card-cta">Enter World →</span>
-              </div>
-            </a>
-            <a class="world-card world-card--math" href="numbuzz-quest.html">
-              <div class="world-card-art" style="background-image:url('assets/worlds/math/backgrounds/math-hub-card.webp')"></div>
-              <div class="world-card-body">
-                <p class="world-card-kicker"><span aria-hidden="true">🧮</span></p>
-                <h2>Math World</h2>
-                <p class="world-card-tags">Counting • Operations • Problem Solving</p>
-                <span class="world-card-cta">Enter World →</span>
-              </div>
-            </a>
-          </div>
-        </section>
+      <section class="landing-section" aria-label="Arcade Adventures">
+        <h2 class="hub-section-label">Arcade Adventures</h2>
+        <div class="arcade-card-row">
+          <a class="arcade-mini arcade-mini--spelling" href="abcbuzz.html">
+            <img src="abcbuzz.svg" alt="">
+            <span>AbcBuzz</span>
+            <small>Spelling · colors &amp; letters</small>
+          </a>
+          <a class="arcade-mini arcade-mini--reading" href="sentencequest.html">
+            <img src="sentencequest.svg" alt="">
+            <span>SentenceQuest</span>
+            <small>Reading · build sentences</small>
+          </a>
+          <a class="arcade-mini arcade-mini--reading" href="flipmatch.html">
+            <img src="flipmatch.svg" alt="">
+            <span>FlipMatch</span>
+            <small>Memory pairs</small>
+          </a>
+          <a class="arcade-mini arcade-mini--math" href="patternpop.html">
+            <img src="patternpop.svg" alt="">
+            <span>PatternPop</span>
+            <small>Math · what comes next</small>
+          </a>
+          <a class="arcade-mini arcade-mini--reading" href="rhymetime.html">
+            <img src="rhymetime.svg" alt="">
+            <span>RhymeTime</span>
+            <small>Reading · tap the rhyme</small>
+          </a>
+        </div>
+      </section>
 
-        <section class="hub-arcade" id="games" aria-label="Arcade titles">
-          <h2 class="hub-section-label">Arcade Adventures</h2>
-          <div class="arcade-card-row">
-            <a class="arcade-mini arcade-mini--spelling" href="abcbuzz.html">
-              <img src="abcbuzz.svg" alt="">
-              <span>AbcBuzz</span>
-              <small>Spelling · colors &amp; letters</small>
-            </a>
-            <a class="arcade-mini arcade-mini--reading" href="sentencequest.html">
-              <img src="sentencequest.svg" alt="">
-              <span>SentenceQuest</span>
-              <small>Reading · build sentences</small>
-            </a>
-            <a class="arcade-mini arcade-mini--reading" href="flipmatch.html">
-              <img src="flipmatch.svg" alt="">
-              <span>FlipMatch</span>
-              <small>Memory pairs</small>
-            </a>
-            <a class="arcade-mini arcade-mini--math" href="patternpop.html">
-              <img src="patternpop.svg" alt="">
-              <span>PatternPop</span>
-              <small>Math · what comes next</small>
-            </a>
-            <a class="arcade-mini arcade-mini--reading" href="rhymetime.html">
-              <img src="rhymetime.svg" alt="">
-              <span>RhymeTime</span>
-              <small>Reading · tap the rhyme</small>
-            </a>
-          </div>
-        </section>
+      <section class="landing-section" id="games" aria-label="More games from 103 Arcade Studios">
+        <h2 class="hub-section-label">More Games From 103 Arcade Studios</h2>
+        <div class="platform-grid">
+          <article class="platform-card">
+            <p class="platform-card-ico" aria-hidden="true">🧩</p>
+            <h3>Avery's Riddle Me This</h3>
+            <p class="platform-card-blurb">Hundreds of riddles to crack, solo or with the whole family — our hit mobile game.</p>
+            <p class="platform-card-tags">iOS · Android</p>
+            <div class="platform-card-links">
+              <a href="https://apps.apple.com/us/app/averys-riddle-me-this/id6788359718" target="_blank" rel="noopener">App Store</a>
+              <a href="https://play.google.com/store/apps/details?id=com.averysriddlemethis.app" target="_blank" rel="noopener">Google Play</a>
+            </div>
+          </article>
+          <article class="platform-card">
+            <p class="platform-card-ico" aria-hidden="true">🎬</p>
+            <h3>The Cutting Room Floor</h3>
+            <p class="platform-card-blurb">Our 2026 Epic MegaJam entry — a puzzle adventure inside a mysterious film studio.</p>
+            <p class="platform-card-tags">Windows · itch.io</p>
+            <div class="platform-card-links">
+              <a href="https://jonesisaac711gmailcom.itch.io/glass-box-2026-epic-ai-megajam-entry" target="_blank" rel="noopener">Play on itch.io</a>
+            </div>
+          </article>
+          <article class="platform-card">
+            <p class="platform-card-ico" aria-hidden="true">⏱️</p>
+            <h3>Riddle Rush</h3>
+            <p class="platform-card-blurb">36 riddles, 60 seconds, streak multipliers — how hot can your streak get?</p>
+            <p class="platform-card-tags">Google Playground · Game Makers Challenge entry</p>
+            <div class="platform-card-links">
+              <a href="https://playground.google/create/3180089013427871613" target="_blank" rel="noopener">Play in Playground</a>
+            </div>
+          </article>
+          <article class="platform-card">
+            <p class="platform-card-ico" aria-hidden="true">🤟</p>
+            <h3>Sign Quest</h3>
+            <p class="platform-card-blurb">Match the hand sign to the letter and learn ASL fingerspelling against the clock.</p>
+            <p class="platform-card-tags">Google Playground · Game Makers Challenge entry</p>
+            <div class="platform-card-links">
+              <a href="https://playground.google/create/5386765904899083874" target="_blank" rel="noopener">Play in Playground</a>
+            </div>
+          </article>
+          <article class="platform-card">
+            <p class="platform-card-ico" aria-hidden="true">🌙</p>
+            <h3>Night Watch</h3>
+            <p class="platform-card-blurb">Work the night shift at a cozy community center — keep it calm and lit until sunrise.</p>
+            <p class="platform-card-tags">Google Playground · Game Makers Challenge entry</p>
+            <div class="platform-card-links">
+              <a href="https://playground.google/create/8182045496249164405" target="_blank" rel="noopener">Play in Playground</a>
+            </div>
+          </article>
+        </div>
+      </section>
 
-        <section class="hub-platforms" id="more-games" aria-label="More games from 103 Arcade Studios">
-          <h2 class="hub-section-label">More Games From 103 Arcade Studios</h2>
-          <div class="platform-grid">
-            <article class="platform-card">
-              <p class="platform-card-ico" aria-hidden="true">🧩</p>
-              <h3>Avery's Riddle Me This</h3>
-              <p class="platform-card-blurb">Hundreds of riddles to crack, solo or with the whole family — our hit mobile game.</p>
-              <p class="platform-card-tags">iOS · Android</p>
-              <div class="platform-card-links">
-                <a href="https://apps.apple.com/us/app/averys-riddle-me-this/id6788359718" target="_blank" rel="noopener">App Store</a>
-                <a href="https://play.google.com/store/apps/details?id=com.averysriddlemethis.app" target="_blank" rel="noopener">Google Play</a>
-              </div>
-            </article>
-            <article class="platform-card">
-              <p class="platform-card-ico" aria-hidden="true">🎬</p>
-              <h3>The Cutting Room Floor</h3>
-              <p class="platform-card-blurb">Our 2026 Epic MegaJam entry — a puzzle adventure inside a mysterious film studio.</p>
-              <p class="platform-card-tags">Windows · itch.io</p>
-              <div class="platform-card-links">
-                <a href="https://jonesisaac711gmailcom.itch.io/glass-box-2026-epic-ai-megajam-entry" target="_blank" rel="noopener">Play on itch.io</a>
-              </div>
-            </article>
-            <article class="platform-card">
-              <p class="platform-card-ico" aria-hidden="true">⏱️</p>
-              <h3>Riddle Rush</h3>
-              <p class="platform-card-blurb">36 riddles, 60 seconds, streak multipliers — how hot can your streak get?</p>
-              <p class="platform-card-tags">Google Playground · Game Makers Challenge entry</p>
-              <div class="platform-card-links">
-                <a href="https://playground.google/create/3180089013427871613" target="_blank" rel="noopener">Play in Playground</a>
-              </div>
-            </article>
-            <article class="platform-card">
-              <p class="platform-card-ico" aria-hidden="true">🤟</p>
-              <h3>Sign Quest</h3>
-              <p class="platform-card-blurb">Match the hand sign to the letter and learn ASL fingerspelling against the clock.</p>
-              <p class="platform-card-tags">Google Playground · Game Makers Challenge entry</p>
-              <div class="platform-card-links">
-                <a href="https://playground.google/create/5386765904899083874" target="_blank" rel="noopener">Play in Playground</a>
-              </div>
-            </article>
-            <article class="platform-card">
-              <p class="platform-card-ico" aria-hidden="true">🌙</p>
-              <h3>Night Watch</h3>
-              <p class="platform-card-blurb">Work the night shift at a cozy community center — keep it calm and lit until sunrise.</p>
-              <p class="platform-card-tags">Google Playground · Game Makers Challenge entry</p>
-              <div class="platform-card-links">
-                <a href="https://playground.google/create/8182045496249164405" target="_blank" rel="noopener">Play in Playground</a>
-              </div>
-            </article>
-          </div>
-        </section>
-
-        <section class="hub-divisions" aria-label="Our divisions">
-          <h2 class="hub-section-label">One Company, Two Creative Divisions</h2>
-          <p class="hub-divisions-copy"><strong>103 Arcade Studios</strong> makes the games. <strong>CIII Press</strong> publishes the stories. Meet both divisions and see what each one is releasing.</p>
-          <a class="hub-divisions-cta" href="https://103-arcade-studios-site.vercel.app/" target="_blank" rel="noopener">Visit 103 Arcade Studios &amp; CIII Press →</a>
-        </section>
-      </main>
-
-      <aside class="hub-rail hub-rail--right" aria-label="Adventures and shortcuts">
-        <section class="hub-glass hub-adventure">
-          <h2>Today’s Adventure</h2>
-          <p class="hub-adventure-world" id="hub-adventure-world">Reading World</p>
-          <div class="hub-adventure-art" style="background-image:url('assets/worlds/reading/backgrounds/reading-hub-card.webp')"></div>
-          <h3 id="hub-adventure-title">The Missing Map Pieces</h3>
-          <p id="hub-adventure-blurb">Find the next story clue and keep your streak going.</p>
-          <a class="btn hub-adventure-btn" id="hub-adventure-btn" href="wordquest-quest.html">Start Adventure</a>
-        </section>
-        <section class="hub-glass">
-          <h2>Quick Access</h2>
-          <div class="hub-quick">
-            <a class="hub-quick-link" href="wordquest.html">Companions</a>
-            <a class="hub-quick-link" href="wordquest.html">Trophies</a>
-            <span class="hub-quick-link is-locked" title="Unlock by completing lessons">Secret Lab 🔒</span>
-            <span class="hub-quick-link is-locked" title="Coming soon on the hub">Parent Mode 🔒</span>
-          </div>
-        </section>
-      </aside>
-    </div>
+      <section class="hub-divisions landing-section" id="divisions" aria-label="Our divisions">
+        <h2 class="hub-section-label">One Company, Two Creative Divisions</h2>
+        <p class="hub-divisions-copy"><strong>103 Arcade Studios</strong> makes the games. <strong>CIII Press</strong> publishes the stories. Meet both divisions and see what each one is releasing.</p>
+        <a class="hub-divisions-cta" href="https://103-arcade-studios-site.vercel.app/" target="_blank" rel="noopener">Visit 103 Arcade Studios &amp; CIII Press →</a>
+      </section>
+    </main>
 
     <footer class="site-footer hub-footer">
       <p class="hub-tagline">Big dreams + Better skills + Brighter future.</p>
@@ -238,209 +182,9 @@
         <img class="hub-footer-mark" src="arcade-logo.png" alt="103 Arcade Studios" onerror="this.onerror=null;this.src='arcade-logo.svg'">
         <img class="hub-footer-llc" src="logo.png" alt="103 Software Solutions LLC">
       </div>
-      <p>&copy; 2026 103 Arcade Hub. Built by <strong>103 Software Solutions LLC</strong>. All Rights Reserved.</p>
+      <p>&copy; 2026 103 Arcade Studios. Built by <strong>103 Software Solutions LLC</strong>. All Rights Reserved.</p>
       <p><a href="https://103-arcade-studios-site.vercel.app/" target="_blank" rel="noopener">103 Arcade Studios &amp; CIII Press — our two divisions</a></p>
     </footer>
   </div>
-
-  <div class="overlay hidden" id="hub-profile-overlay" role="dialog" aria-modal="true" aria-labelledby="hub-profile-title">
-    <div class="overlay-card hub-overlay-card">
-      <h2 id="hub-profile-title">Your Profile</h2>
-      <p>This name shows on the dashboard. Worlds keep their own progress.</p>
-      <label for="hub-name-input">Player name</label>
-      <input id="hub-name-input" maxlength="24" autocomplete="nickname" placeholder="Explorer">
-      <div class="actions">
-        <button class="btn" type="button" id="hub-profile-save">Save</button>
-        <button class="btn secondary" type="button" id="hub-profile-close">Close</button>
-      </div>
-    </div>
-  </div>
-
-  <div class="overlay hidden" id="hub-settings-overlay" role="dialog" aria-modal="true" aria-labelledby="hub-settings-title">
-    <div class="overlay-card hub-overlay-card">
-      <h2 id="hub-settings-title">Settings</h2>
-      <p>Sound on the hub. Each World still has its own mute button inside the game.</p>
-      <div class="actions">
-        <button class="btn" type="button" id="hub-settings-mute">Mute sounds</button>
-        <button class="btn secondary" type="button" id="hub-settings-close">Close</button>
-      </div>
-    </div>
-  </div>
-
-  <script>
-(function () {
-  var HUB_NAME_KEY = "arcade_hub_profile";
-  var MUTE_KEY = "arcade_hub_mute";
-  var WORLD_KEYS = [
-    { key: "wordquest_profile", href: "wordquest-quest.html", label: "Reading World" },
-    { key: "spellbuzz_profile", href: "spellbuzz-quest.html", label: "Spelling World" },
-    { key: "numbuzz_profile", href: "numbuzz-quest.html", label: "Math World" }
-  ];
-
-  function readJson(key) {
-    try {
-      return JSON.parse(localStorage.getItem(key) || "null");
-    } catch (e) {
-      return null;
-    }
-  }
-
-  function hubProfile() {
-    var p = readJson(HUB_NAME_KEY);
-    return p && typeof p === "object" ? p : {};
-  }
-
-  function worldName() {
-    for (var i = 0; i < WORLD_KEYS.length; i++) {
-      var p = readJson(WORLD_KEYS[i].key);
-      if (p && p.name && String(p.name).trim()) return String(p.name).trim();
-    }
-    return "";
-  }
-
-  function playerName() {
-    var hub = hubProfile().name;
-    if (hub && String(hub).trim()) return String(hub).trim();
-    return worldName() || "Explorer";
-  }
-
-  function xpOf(p) {
-    if (!p) return 0;
-    if (typeof p.xp === "number") return p.xp;
-    if (p.stats && typeof p.stats.xp === "number") return p.stats.xp;
-    return 0;
-  }
-
-  function starsOf(p) {
-    if (!p) return 0;
-    if (typeof p.stars === "number") return p.stars;
-    if (p.stats && typeof p.stats.stars === "number") return p.stats.stars;
-    return 0;
-  }
-
-  function companionsOf(p) {
-    if (!p || !p.engagement) return 0;
-    var list = p.engagement.companions;
-    return Array.isArray(list) ? list.length : 0;
-  }
-
-  function setText(id, value) {
-    var el = document.getElementById(id);
-    if (el) el.textContent = value;
-  }
-
-  var name = playerName();
-  setText("hub-player-greet", ", " + name);
-  setText("hub-userchip-name", name);
-  var nameInput = document.getElementById("hub-name-input");
-  if (nameInput) nameInput.value = name === "Explorer" && !hubProfile().name && !worldName() ? "" : name;
-
-  var totalXp = 0;
-  var totalStars = 0;
-  var totalCompanions = 0;
-  var richest = WORLD_KEYS[0];
-  var richestXp = -1;
-  WORLD_KEYS.forEach(function (world) {
-    var p = readJson(world.key);
-    var xp = xpOf(p);
-    totalXp += xp;
-    totalStars += starsOf(p);
-    totalCompanions += companionsOf(p);
-    if (xp > richestXp) {
-      richestXp = xp;
-      richest = world;
-    }
-  });
-
-  // Standalone games publish "<game>_profile" with the same xp/stars shape
-  // (see AUDIT-2026-10-16.md, hub profile contract). Their play counts here too.
-  var EXTRA_PROFILE_KEYS = ["flipmatch_profile", "abcbuzz_profile", "patternpop_profile", "rhymetime_profile", "sentencequest_profile"];
-  EXTRA_PROFILE_KEYS.forEach(function (key) {
-    var p = readJson(key);
-    totalXp += xpOf(p);
-    totalStars += starsOf(p);
-  });
-
-  var level = Math.max(1, Math.floor(totalXp / 500) + 1);
-  var intoLevel = totalXp % 500;
-  var fill = document.getElementById("hub-xp-fill");
-  if (fill) fill.style.width = Math.round((intoLevel / 500) * 100) + "%";
-  setText("hub-xp-label", "Level " + level + " Adventurer");
-  setText("hub-xp-count", intoLevel + " / 500 XP");
-  var xpWrap = document.getElementById("hub-xp");
-  if (xpWrap) xpWrap.setAttribute("aria-label", "Level " + level + ", " + intoLevel + " of 500 XP");
-  setText("hub-stat-xp", String(totalXp));
-  setText("hub-stat-stars", String(totalStars));
-  setText("hub-stat-companions", String(totalCompanions));
-
-  setText("hub-adventure-world", richest.label);
-  var adventureBtn = document.getElementById("hub-adventure-btn");
-  if (adventureBtn) adventureBtn.href = richest.href;
-  var adventureArt = document.querySelector(".hub-adventure-art");
-  if (adventureArt) {
-    var art = {
-      "wordquest-quest.html": "assets/worlds/reading/backgrounds/reading-hub-card.webp",
-      "spellbuzz-quest.html": "assets/worlds/spelling/backgrounds/spelling-hub-card.webp",
-      "numbuzz-quest.html": "assets/worlds/math/backgrounds/math-hub-card.webp"
-    };
-    adventureArt.style.backgroundImage = "url('" + (art[richest.href] || art["wordquest-quest.html"]) + "')";
-  }
-
-  var muted = localStorage.getItem(MUTE_KEY) === "1";
-  function syncMute() {
-    var muteBtn = document.getElementById("hub-mute");
-    var settingsMute = document.getElementById("hub-settings-mute");
-    if (muteBtn) {
-      muteBtn.textContent = muted ? "🔇" : "🔊";
-      muteBtn.setAttribute("aria-label", muted ? "Unmute sounds" : "Mute sounds");
-    }
-    if (settingsMute) settingsMute.textContent = muted ? "Unmute sounds" : "Mute sounds";
-  }
-  function toggleMute() {
-    muted = !muted;
-    localStorage.setItem(MUTE_KEY, muted ? "1" : "0");
-    syncMute();
-  }
-  syncMute();
-  document.getElementById("hub-mute").addEventListener("click", toggleMute);
-  document.getElementById("hub-settings-mute").addEventListener("click", toggleMute);
-
-  function openOverlay(id) {
-    document.getElementById(id).classList.remove("hidden");
-  }
-  function closeOverlay(id) {
-    document.getElementById(id).classList.add("hidden");
-  }
-  document.getElementById("hub-nav-profile").addEventListener("click", function () {
-    openOverlay("hub-profile-overlay");
-    nameInput && nameInput.focus();
-  });
-  document.getElementById("hub-userchip-btn").addEventListener("click", function () {
-    openOverlay("hub-profile-overlay");
-    nameInput && nameInput.focus();
-  });
-  document.getElementById("hub-nav-settings").addEventListener("click", function () {
-    openOverlay("hub-settings-overlay");
-  });
-  document.getElementById("hub-profile-close").addEventListener("click", function () {
-    closeOverlay("hub-profile-overlay");
-  });
-  document.getElementById("hub-settings-close").addEventListener("click", function () {
-    closeOverlay("hub-settings-overlay");
-  });
-  document.getElementById("hub-profile-save").addEventListener("click", function () {
-    var next = (nameInput && nameInput.value || "").trim() || "Explorer";
-    localStorage.setItem(HUB_NAME_KEY, JSON.stringify({ name: next }));
-    setText("hub-player-greet", ", " + next);
-    setText("hub-userchip-name", next);
-    closeOverlay("hub-profile-overlay");
-  });
-  document.querySelectorAll(".overlay").forEach(function (el) {
-    el.addEventListener("click", function (ev) {
-      if (ev.target === el) el.classList.add("hidden");
-    });
-  });
-})();
-  </script>
 </body>
 </html>
