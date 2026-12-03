@@ -1290,6 +1290,16 @@ body.hub-page .hub-brand {
   text-decoration: none;
 }
 
+body.hub-page .hub-brand-name {
+  margin-left: 0.6rem;
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  line-height: 1.15;
+  color: #fff;
+  text-shadow: 0 0 12px rgba(0,255,255,.35);
+}
+
 body.hub-page .hub-brand-logo {
   width: 72px;
   height: 72px;
@@ -1949,6 +1959,7 @@ body.hub-page .hub-footer p {
       "nav nav";
   }
   body.hub-page .hub-brand { grid-area: brand; }
+  body.hub-page .hub-brand-name { font-size: 0.88rem; margin-left: 0.45rem; }
   body.hub-page .hub-userchip { grid-area: user; }
   body.hub-page .hub-nav { grid-area: nav; justify-content: space-between; }
   body.hub-page .hub-nav-link { padding: 0.4rem 0.45rem; font-size: 0.75rem; }
