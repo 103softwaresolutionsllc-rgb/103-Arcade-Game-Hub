@@ -371,6 +371,20 @@
       object-fit: contain;
       filter: drop-shadow(0 0 10px rgba(0,255,255,.35));
     }
+    /* Footer logo pair (Isaac, Dec 4 2026): the circular 103 Arcade
+       Gaming Division emblem beside the circular LLC logo. */
+    .site-footer .footer-logos {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: center;
+      gap: 1rem;
+    }
+    .site-footer .footer-logos img {
+      width: 76px;
+      height: 76px;
+      border-radius: 50%;
+    }
     .site-footer p {
       font-size: 0.82rem;
       color: var(--muted);
@@ -1906,6 +1920,7 @@ body.hub-page .hub-footer-mark {
 }
 
 body.hub-page .hub-footer-llc {
+  border-radius: 50%;
   filter: drop-shadow(0 0 10px rgba(0,255,255,.3)) !important;
 }
 
@@ -2698,6 +2713,8 @@ body.landing-page .landing-feature-art {
 body.landing-page .landing-feature-body { padding: 1.1rem 1.2rem 1.25rem; }
 body.landing-page .landing-feature-body h3 { margin: 0.25rem 0 0.45rem; font-size: 1.45rem; color: #fff; }
 body.landing-page .landing-feature-body p { margin: 0 0 0.55rem; color: var(--muted); line-height: 1.6; font-size: 0.95rem; }
+body.landing-page .landing-feature-credit { font-size: 0.85rem !important; letter-spacing: 0.03em; }
+body.landing-page .landing-feature-credit strong { color: #ffe08a; }
 
 body.landing-page .landing-feature-status {
   display: inline-block;
